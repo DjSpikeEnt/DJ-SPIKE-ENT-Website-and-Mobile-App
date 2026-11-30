@@ -1,11 +1,18 @@
-DJ SPIKE ENT — iPhone PWA Test Preview (v0.1)
+DJ SPIKE ENT DIGITAL CONTACT CARD — UPDATED
 
-This is a separate test deployment. It does not overwrite your current live site.
+Included files:
+- contact.html: mobile-friendly English/Spanish contact page with the original DJ SPIKE logo
+- DJ_SPIKE_ENT.vcf: saveable contact file with one entry for each social profile
+- DJ_SPIKE_ENT_Logo.png: your supplied original logo artwork
 
-To deploy manually:
-1. In Netlify, create a NEW site (do not select your existing djspikeentnj site).
-2. Use Netlify's manual deploy / drag-and-drop deploy and upload the unzipped folder contents.
-3. Open the new Netlify URL in Safari on your iPhone.
-4. Tap Share, then Add to Home Screen, then Add.
+The webpage has one clickable entry each for Instagram, Facebook, Threads, TikTok and YouTube. WhatsApp appears once as a message button. Email appears once in the contact details. Phone and website address are also shown.
 
-This first preview makes the existing landing-page experience installable and adds app-style bottom navigation. The mixes link opens YouTube. The existing quote form still opens a pre-filled email. Live Supabase gallery, customer likes, video compression, and connected booking workflows are not included in this first preview yet.
+UPLOAD ALL THREE FILES to the ROOT of your website repository/deployment, keeping them together in the same folder.
+
+Then test this page:
+https://djspikeentnj.netlify.app/contact.html
+
+The SAVE CONTACT button downloads DJ_SPIKE_ENT.vcf. Some phone Contacts apps may not display every social link inside the saved contact; all social links remain visible and clickable on the webpage.
+
+After the page is live and tested, use this same page address for both the NFC accessory and printed QR code:
+https://djspikeentnj.netlify.app/contact.html
